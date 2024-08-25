@@ -1,0 +1,5 @@
+![Prototipo proyecto_page-0001](https://github.com/P4uL1n9/GRUPO04-2024-PROYINF/assets/94177819/67d559f8-c62e-453e-8c09-18902867ae91)
+![Prototipo proyecto_page-0002](https://github.com/P4uL1n9/GRUPO04-2024-PROYINF/assets/94177819/1473052f-607d-4dc7-aeba-482059a4061b)
+![Prototipo proyecto_page-0003](https://github.com/P4uL1n9/GRUPO04-2024-PROYINF/assets/94177819/f47ca8ee-c173-45f5-b208-425c28dcc8f5)
+![Prototipo proyecto_page-0004](https://github.com/P4uL1n9/GRUPO04-2024-PROYINF/assets/94177819/1e46adf1-526c-4fc1-8c00-80eb6187f03d)
+![Prototipo proyecto_page-0005](https://github.com/P4uL1n9/GRUPO04-2024-PROYINF/assets/94177819/6c281a64-53c0-49ef-9cd5-58a9122f4a10)
