@@ -1,0 +1,1 @@
+![ModeloDeDominio](https://github.com/P4uL1n9/GRUPO04-2024-PROYINF/assets/94177819/dd8b3934-1a59-49bd-8142-3a9f43b277dc)
