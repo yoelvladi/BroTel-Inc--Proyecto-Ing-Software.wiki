@@ -10,3 +10,6 @@ En el siguiente apartado se dará a conocer un prototipo del funcionamiento del 
 * [Prototipo del sistema](Prototipo-del-sistema)
 
 * [Resultados finales](Resultados-finales)
+
+Autoevaluación en SEMAT:
+* [Autoevaluación](Autoevaluación)
