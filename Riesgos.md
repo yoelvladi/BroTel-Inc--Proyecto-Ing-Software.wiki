@@ -28,9 +28,7 @@
 
 # Riesgo 3: Integración de múltiples bibliotecas y herramientas
 
-**Descripción:** La integración de bibliotecas como Cornerstone, vtk.js, y posibles otros componentes puede generar problemas de compatibilidad y aumentar la 
-
-complejidad del código.
+**Descripción:** La integración de bibliotecas como Cornerstone, vtk.js, y posibles otros componentes puede generar problemas de compatibilidad y aumentar la complejidad del código.
 
 **Objetivo afectado:** Integración y mantenimiento del software.
 
