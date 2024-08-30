@@ -14,7 +14,7 @@
 
 # Riesgo 2: Complejidad técnica de las herramientas de visualización y medición
 
-**Descripción:** La implementación de herramientas avanzadas de visualización (MIP, MPR, rotación 3D) y medición anatómica es técnicamente compleja y puede requerir tiempo adicional y recursos.
+**Descripción:** La implementación de herramientas avanzadas de visualización (MIP, MPR, rotación 3D) y medición anatómica es técnicamente compleja y puede requerir tiempo y recursos adicionales.
 
 **Objetivo afectado:** Desarrollo del software, plazos de entrega.
 
