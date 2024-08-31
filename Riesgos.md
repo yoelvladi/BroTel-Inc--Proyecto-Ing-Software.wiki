@@ -51,7 +51,7 @@ de conflictos.
 
 **Probabilidad de ocurrencia:** Media.
 
-**Medidas de mitigación:** Optimización del código, utilización de técnicas de carga progresiva, pruebas de rendimiento en diferentes escenarios.
+**Medidas de mitigación:** Optimización del código, utilización de técnicas de carga progresiva, pruebas de rendimiento en diferentes escenarios, pruebas de rendimiento en diferentes dispositivos.
 
 **Estado del riesgo:** Activo y no mitigado.
 
@@ -65,8 +65,7 @@ de conflictos.
 
 **Probabilidad de ocurrencia:** Media.
 
-**Medidas de mitigación:** Realizar pruebas de usabilidad con usuarios representativos, iterar sobre el diseño de la interfaz de usuario con base en el 
-feedback.
+**Medidas de mitigación:** Realizar pruebas de usabilidad con usuarios representativos, iterar sobre el diseño de la interfaz de usuario con base en el feedback.
 
 **Estado del riesgo:** Activo y mitigado parcialmente.
 
@@ -80,7 +79,7 @@ feedback.
 
 **Probabilidad de ocurrencia:** Alta.
 
-**Medidas de mitigación:** Realizar una planificación cuidadosa con márgenes de tiempo, mantener una comunicación constante dentro del equipo para detectar bloqueos tempranos.
+**Medidas de mitigación:** Realizar una planificación cuidadosa con márgenes de tiempo, mantener una comunicación constante dentro del equipo para detectar bloqueos tempranos, tener puntos de control para evaluar el rendimiento del trabajo realizado.
 
 **Estado del riesgo:** Activo y no mitigado.
 
