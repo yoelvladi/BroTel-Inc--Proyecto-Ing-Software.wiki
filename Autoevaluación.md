@@ -167,7 +167,7 @@ El proyecto ha avanzado en cuanto al equipo y se encuentra en los siguientes est
 * * [x] Líneas de comunicación definidas.
 * [ ] **Colaborando:**
 * * [x] Comunicación frecuente y abierta.
-* * [x] Miembros trabajando juntos efectivamente.
+* * [ ] Miembros trabajando juntos efectivamente.
 * * [x] El progreso monitoreado.
 * * [ ] Ajustes realizados para maximizar rendimiento.
 * [ ] **Realizando:**
