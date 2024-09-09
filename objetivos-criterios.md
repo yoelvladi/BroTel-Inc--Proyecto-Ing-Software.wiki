@@ -16,5 +16,5 @@ Los criterios de éxito serían:
 
 _**actualizaciones**_
 
-*El software permite ver la imagen en 3D, además permite cambiar los colores de la imagen.
+* El software permite ver la imagen en 3D, además permite cambiar los colores de la imagen.
 * El software cumple con el diseño deseado por el cliente, siendo intuitivo y acorde al proposito del software 
