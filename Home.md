@@ -14,3 +14,6 @@ En el siguiente apartado se dará a conocer un prototipo del funcionamiento del 
 Autoevaluación en SEMAT:
 * [Autoevaluación](Autoevaluación)
 * [Riesgos](Riesgos)
+
+Procesos:
+* [Proceso descrito por el cliente](Proceso)
