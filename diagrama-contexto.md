@@ -1,6 +1,7 @@
 
-![Diagrama de contexto](https://github.com/P4uL1n9/GRUPO04-2024-PROYINF/assets/94177819/b3e3af88-a557-4c16-80e3-c7c84f2d8d42)
 
+
+![Procesador de imágenes (2)](https://github.com/user-attachments/assets/f5a99cfb-253c-47dd-bc5d-c68fe14a15bf)
 
 Supuestos:
 * Los médicos serán los usuarios de la aplicación, estos llevaran las imágenes en formato DICOM para la utilización del software.
