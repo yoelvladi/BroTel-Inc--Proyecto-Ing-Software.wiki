@@ -9,3 +9,4 @@ Supuestos:
 
 Actores relevantes:
 * Usuarios (médicos o especialistas)
+* Pacientes
