@@ -24,6 +24,6 @@
 
 # HU008: Log In para pacientes
 
-![Diagrama secuencia (3)](https://github.com/user-attachments/assets/732d9ca6-958b-4e31-ad3d-97ce08c87221)
+![Diagrama secuencia (4)](https://github.com/user-attachments/assets/ac611358-31fb-491c-9ef8-2915ac09d6a1)
 
 
