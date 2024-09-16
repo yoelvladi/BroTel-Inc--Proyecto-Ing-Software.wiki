@@ -5,9 +5,10 @@ El objetivo de este proyecto son:
 * Proporcionar un software que mejore la eficiencia y precisión del diagnóstico médico.
 
 _**actualizaciones**_
-* Implementar un función que permita ver la imagen en 3D 
-* Implementar una función que permita cambiar los colores de la imagen
-* Mejorar la interfaz y diseño del proyecto
+* Implementar un función que permita ver la imagen en 3D.
+* Implementar una función que permita cambiar los colores de la imagen.
+* Mejorar la interfaz y diseño del proyecto.
+* Implementar una base de datos donde se almacenen las imágenes que sea accesible por los pacientes.
 
 
 Los criterios de éxito serían: 
@@ -17,4 +18,5 @@ Los criterios de éxito serían:
 _**actualizaciones**_
 
 * El software permite ver la imagen en 3D, además permite cambiar los colores de la imagen.
-* El software cumple con el diseño deseado por el cliente, siendo intuitivo y acorde al proposito del software 
+* El software cumple con el diseño deseado por el cliente, siendo intuitivo y acorde al proposito del software.
+* La base de datos almacena correctamente las imágenes y estas solo son accesibles por los médicos y los pacientes correspondientes.
