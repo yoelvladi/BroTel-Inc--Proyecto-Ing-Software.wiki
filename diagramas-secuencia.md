@@ -9,3 +9,7 @@
 # HU003: Exportar información de la cabecera DICOM
 
 ![image](https://github.com/P4uL1n9/GRUPO04-2024-PROYINF/assets/103295317/8924a6c4-a92c-425e-b42e-b1bb67ad62d3)
+
+# HU004: Visualización en 3D
+
+![Diagrama secuencia](https://github.com/user-attachments/assets/5ffffd82-3819-4ebb-b5c5-17178f58152d)
